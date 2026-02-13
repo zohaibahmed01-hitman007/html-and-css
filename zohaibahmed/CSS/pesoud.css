@@ -1,0 +1,17 @@
+input{
+    background-color: darkgray;
+}
+
+
+input:hover{
+    background-color: blue;
+}
+
+
+input:focus{
+    background-color: coral;
+}
+
+input:active{
+    background-color: fuchsia;
+}

@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Foldit:wght@100..900&display=swap');
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+nav{
+    text-align: center;
+    margin: 15%;
+}
+nav h3{
+   display: inline-block;
+    font-size: 22px;
+    border-radius: 15px;
+    border: 1px solid transparent;
+    margin: 12%;
+    transition: all 0.4s;
+    padding: 10px
+}
+
+nav h3 a{
+    color: chocolate;
+      font-family: "Foldit", sans-serif;
+      text-decoration: none;
+}
+
+nav h3:hover{
+    transform: translateY(-8)
+
+}
