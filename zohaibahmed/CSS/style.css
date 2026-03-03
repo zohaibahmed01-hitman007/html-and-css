@@ -1,15 +1,28 @@
- h1{
-            background-color: azure;
-        }
-        .firsth1{
-            background-color: brown;
-        }
-        #firstid{
-            background-color: beige;
-        }
-        .firstpara{
-            background-color: blue
-        }
-        .secondpara{
-            background-color: crimson;
-        }
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+.parent{
+    background-color: blue;
+    width: 100%;
+    height: 50vh;
+}
+
+.child{
+    width: 50%;
+    height: 50%;
+    background-color: aqua;
+}
+
+@media (max-width:500px) {
+    .parent{
+        background-color: crimson;
+    }
+
+    .child{
+        width: 100%;
+        height: 100%;
+    }
+
+}
